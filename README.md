@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:khinchanpt@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: khinchanpt@gmail.com" /></a>
+  📧 Connect via Gmail: <a href="mailto:khinchanpt@gmail.com"><b>khinchanpt@gmail.com</b></a>
 </p>
 
 <p align="center">
