@@ -1,4 +1,4 @@
-<h1 align="center">Khin Nyein Chan (Shan)</h1>
+<h1 align="center">Khin Chan</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=React+%2F+TypeScript+%2F+Next.js+Fullstack+Developer;AI+%26+Web3+Development;Smart+Contracts+%C2%B7+dApps+%C2%B7+APIs" alt="React / TypeScript / Next.js Fullstack Developer · AI & Web3 Development" />
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/khin-chan-4a7715347/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:khinchanpt@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: khinchanpt@gmail.com" /></a>
 </p>
 
 <p align="center">
